@@ -1,15 +1,17 @@
-<!---
+---
+layout: default
 title: Certificate in Data Visualization
-description: University of Indiana
---->
+---
 
-## **Certification in Data Visualization**<br/>
-> University of Indiana  
+## **Certificate in Data Visualization**<br/>
+> Indiana University  
 > October 2020
+
+<p><a href="/">Back to home</a></p>
   
 <details>
   <summary>
-    1. <a href="https://github.com/n8sean/portfolio/blob/master/IndianaUniversity_ProjectProposal_20-10-18.pdf">EPA Air Quality Consequent to Forest Fire Consumption of Townships</a>
+    1. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/IndianaUniversity_ProjectProposal_20-10-18.pdf">EPA Air Quality Consequent to Forest Fire Consumption of Townships</a>
   </summary>
   
 <ul>

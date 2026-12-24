@@ -1,3 +1,8 @@
 theme: jekyll-theme-slate
-title: N8sean's Python Projects
-description: Data Science and Machine Learning
+title: "Nathan Hicks — Physics & Software Engineering"
+description: "Physics MS · Scientific Python & C++20 · Flight-test instrumentation, simulation & release engineering"
+url: "https://n8sean.github.io"
+show_downloads: false
+exclude:
+  - README.md
+

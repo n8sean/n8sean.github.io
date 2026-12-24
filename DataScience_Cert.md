@@ -1,9 +1,13 @@
-<!---title: Certificate in Data Science
-description: University of Washington Professional and Continueing Education--->
+---
+layout: default
+title: Certificate in Data Science
+---
 
 <h1><b>Certificate in Data Science</b></h1>
 > University of Washington Professional and Continuing Education<br>
 > January 2020
+
+<p><a href="/">Back to home</a></p>
 
 <hr style="width:50%;text-align:left;margin-left:0"> 
 <p><h3>Course II - Methods for Data Analysis</h3>
@@ -12,7 +16,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    1. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L01_EnergyLoads.ipynb">Visualization of Energy Loads</a><br>
+    1. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L01_EnergyLoads.ipynb">Visualization of Energy Loads</a><br>
     <pre>&nbsp;&nbsp;| Summary Statistical Methods |</pre>
   </summary>
   
@@ -23,7 +27,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    2. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L02_Vizualization.ipynb">Dataset Visualization</a><br>
+    2. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L02_Vizualization.ipynb">Dataset Visualization</a><br>
     <pre>&nbsp;&nbsp;| Multiple Chart Types | Categorical and Numeric Variables |</pre>
   </summary>
   
@@ -35,7 +39,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    3. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L03_MontyHall.ipynb">Monty Hall Problem</a><br>
+    3. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L03_MontyHall.ipynb">Monty Hall Problem</a><br>
     <pre>&nbsp;&nbsp;| Conditional Probability Distributions Simulation |</pre>
   </summary>
   
@@ -46,7 +50,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    4. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L04_AutoHypothesis.ipynb">Automotive Hypothesis Testing / Automotive Dataset</a><br>
+    4. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L04_AutoHypothesis.ipynb">Automotive Hypothesis Testing / Automotive Dataset</a><br>
     <pre>&nbsp;&nbsp; |Hypotheses Testing |</pre>
   </summary>
   
@@ -57,7 +61,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    5. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L05_HypothesisSim.ipynb">Hypothesis Simulation / Automotive Dataset</a><br>
+    5. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L05_HypothesisSim.ipynb">Hypothesis Simulation / Automotive Dataset</a><br>
     <pre>&nbsp;&nbsp;| Summary Statistics and Confidence Intervals - Classical, Bootstrap, and Bayesian Methods | Distribution Identification | Statistical Significance - Tukey |</pre>
   </summary>
   
@@ -77,7 +81,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    6. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L06_AdRegression.ipynb">Advertising Sales Regression</a><br>
+    6. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L06_AdRegression.ipynb">Advertising Sales Regression</a><br>
     <pre>&nbsp;&nbsp;| Linear Regression Modeling | Visualization - Best Fit Line, Slope, Intercept, R-squared, Mean Squared Error |</pre>
   </summary>
   
@@ -102,7 +106,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    7. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L07_ParkinsonPCR.ipynb">Parkinson Disease Tracking</a><br>
+    7. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L07_ParkinsonPCR.ipynb">Parkinson Disease Tracking</a><br>
     <pre>&nbsp;&nbsp;| Principal Component Regression | Principle COmponents | Explained Variance | One-hot Encoding | R-squared |</pre>
   </summary>
   
@@ -124,7 +128,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    8. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L08_TimeseriesOpEd.ipynb">Time Series Regression</a><br>
+    8. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L08_TimeseriesOpEd.ipynb">Time Series Regression</a><br>
     <pre>&nbsp;&nbsp;| ARMA | Time Series Analysis | Forecasting | Visualization - Confidence Intervals |</pre>
   </summary>
   
@@ -145,7 +149,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    9. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L09_BayesOpEd.ipynb">Naïve Baye's Classification</a><br>
+    9. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L09_BayesOpEd.ipynb">Naïve Baye's Classification</a><br>
     <pre>&nbsp;&nbsp;| Naïve Bayes Algorithm | Classification |</pre>
   </summary>
   
@@ -158,7 +162,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    10. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_L10_Sentiment_Analysis2.ipynb">Sentiment Analysis of Tweets</a><br>
+    10. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_L10_Sentiment_Analysis2.ipynb">Sentiment Analysis of Tweets</a><br>
     <pre>&nbsp;&nbsp;| Sentiment Analysis Classification |</pre>
   </summary>
   
@@ -169,7 +173,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    11. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_Milestone-01_KingCountyHousing.ipynb">Project Milestone 1 - King County Housing</a><br>
+    11. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_Milestone-01_KingCountyHousing.ipynb">Project Milestone 1 - King County Housing</a><br>
   </summary>
   
 <ul>
@@ -183,7 +187,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    12. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_Milestone-02_HypothesisSim.ipynb">Project Milestone 2 - Hypothesis Simulation of Housing Data</a><br>
+    12. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_Milestone-02_HypothesisSim.ipynb">Project Milestone 2 - Hypothesis Simulation of Housing Data</a><br>
   </summary>
   
 <ul>
@@ -197,7 +201,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    13. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_Milestone-03_RegressionSim.ipynb">Project Milestone 3 - Regression Simulation of Housing Data</a><br>
+    13. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_Milestone-03_RegressionSim.ipynb">Project Milestone 3 - Regression Simulation of Housing Data</a><br>
   </summary>
   
 <ul>
@@ -208,7 +212,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    14. <a href="https://github.com/n8sean/portfolio/blob/master/Course-02_Milestone-04_KingCountyHousing.ipynb">Project Milestone 4 - King County Housing Data</a><br>
+    14. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-02_Milestone-04_KingCountyHousing.ipynb">Project Milestone 4 - King County Housing Data</a><br>
   </summary>
   
 <ul>
@@ -230,7 +234,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    1. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L01_Understanding-Business-Requirements.pdf">Understanding Business Requirements</a><br>
+    1. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L01_Understanding-Business-Requirements.pdf">Understanding Business Requirements</a><br>
     <pre>&nbsp;&nbsp;| Documentation of Project Data Requirements |</pre>
   </summary>
   
@@ -242,7 +246,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    2. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L02_Classifier-Imbalance.ipynb">Classifier Imbalance</a><br>
+    2. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L02_Classifier-Imbalance.ipynb">Classifier Imbalance</a><br>
     <pre>&nbsp;&nbsp;| Classification Model| Class Imbalance | Model Analysis - Performance, Accuracy |</pre>
   </summary>
   
@@ -257,7 +261,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    3. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L03_Kmeans-Segmentation_Recency-Frequency-Monitary.ipynb">K-means Segmentation / Recency-Frequency-Monitary</a><br>
+    3. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L03_Kmeans-Segmentation_Recency-Frequency-Monitary.ipynb">K-means Segmentation / Recency-Frequency-Monitary</a><br>
     <pre>&nbsp;&nbsp;| K-means Customer Segmentation | Recency, Frequency, Monitary (RFM) Results |</pre>
   </summary>
   
@@ -273,7 +277,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    4. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L04_Feature-Selection_Filter-Wrapper-Embedded.ipynb">Feature Selection / Filter, Wrapper, Embedded</a><br>
+    4. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L04_Feature-Selection_Filter-Wrapper-Embedded.ipynb">Feature Selection / Filter, Wrapper, Embedded</a><br>
     <pre>&nbsp;&nbsp;| Feature Identification - Filter, Wrapper, Embedded |</pre>
   </summary>
   
@@ -291,7 +295,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    5. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L05_Decision-Tree-Classifier_Entropy-Gini.ipynb">Decision Tree Classifier / Entropy, GINI</a>
+    5. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L05_Decision-Tree-Classifier_Entropy-Gini.ipynb">Decision Tree Classifier / Entropy, GINI</a>
     <pre>&nbsp;&nbsp;| Decision Tree Classification | AUC | Model Analysis - Entropy and Gini Coefficients, Precision, Recal, Hyperparameters |</pre>
   </summary>
   
@@ -310,7 +314,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    6. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L06_Decision-Tree_Random-Forest.ipynb">Decision Tree / Random Forest</a><br>
+    6. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L06_Decision-Tree_Random-Forest.ipynb">Decision Tree / Random Forest</a><br>
     <pre>&nbsp;&nbsp;| Decision Tree vs. Random Forest | Dataset Pre-process | Exploratory Data Analysis | Confusion Matrices | Visualization - Tree Structures | Model Analysis - Accuracy</pre>
   </summary>
   
@@ -329,7 +333,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    7. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L07_Support-Vector-Classifier_Support-Vector-Regression.ipynb">Support Vector Classifier, Support Vector Regression</a><br>
+    7. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L07_Support-Vector-Classifier_Support-Vector-Regression.ipynb">Support Vector Classifier, Support Vector Regression</a><br>
     <pre>&nbsp;&nbsp;| Support Vector Machine - Classification, Regression | Scikit - SearchGridCV | Model Analysis - Recall, Precision, F-measure, Predicted Variance, Mean Squared Error | Optimization - Kernel, Hyperparameters |</pre>
   </summary>
   
@@ -349,7 +353,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    8. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L08_Perceptron-Neural-Network.ipynb">Perceptron Neural Network</a><br>
+    8. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L08_Perceptron-Neural-Network.ipynb">Perceptron Neural Network</a><br>
     <pre>&nbsp;&nbsp;| Simple Perceptron Neural Network | Multi-layer Neural Network Classifier | Optimization - Architecture, Learning Rate, Epochs, Momentum |</pre>
   </summary>
   
@@ -371,7 +375,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    9. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L09_Keras_Convolutional-Neural-Network_CIFAR-10.ipynb">Keras Convolutional Neural Network / CIFAR-10 Dataset</a><br>
+    9. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L09_Keras_Convolutional-Neural-Network_CIFAR-10.ipynb">Keras Convolutional Neural Network / CIFAR-10 Dataset</a><br>
     <pre>&nbsp;&nbsp;| TensorFlow | Keras CNN | Dataset Preprocess and Preparation |</pre>
   </summary>
   
@@ -388,7 +392,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    10. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_L10_Keras_Regression-Neural-Network_LTSM_Routers-Newswire.ipynb">Keras Regression Neural Network, LTSM / Routers Newswire Dataset</a><br>
+    10. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_L10_Keras_Regression-Neural-Network_LTSM_Routers-Newswire.ipynb">Keras Regression Neural Network, LTSM / Routers Newswire Dataset</a><br>
     <pre>&nbsp;&nbsp;| Keras LTSM | Model Dataset Preparation |</pre>
   </summary>
   
@@ -406,7 +410,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    11. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_Milestone-01_Feature-Selection_Filter-Wrapper-Embedded.ipynb">Milestone 1 - Feature Selection / Filter, Wrapper, Embedded</a><br>
+    11. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_Milestone-01_Feature-Selection_Filter-Wrapper-Embedded.ipynb">Milestone 1 - Feature Selection / Filter, Wrapper, Embedded</a><br>
   </summary>
   
 <ul>
@@ -427,7 +431,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    12. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_Milestone-02_Decision-Tree_Ensemble-Decision-Tree_Support-Vector-Machine.ipynb">Milestone 2 - Decision Tree / Ensemble, Support Vector Machine</a><br>
+    12. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_Milestone-02_Decision-Tree_Ensemble-Decision-Tree_Support-Vector-Machine.ipynb">Milestone 2 - Decision Tree / Ensemble, Support Vector Machine</a><br>
   </summary>
   
 <ul>
@@ -449,7 +453,7 @@ description: University of Washington Professional and Continueing Education--->
 
 <details>
   <summary>
-    13. <a href="https://github.com/n8sean/portfolio/blob/master/Course-03_Milestone-03_Simple-Neural-Network_Deep-Neural-Network_Regression-Neural-Network.ipynb">Milestone 3 - Simple Neural Network, Deep Neural Network, Regression Neural Network</a><br>
+    13. <a href="https://github.com/n8sean/Data_Science_Certificate_UW/blob/master/Course-03_Milestone-03_Simple-Neural-Network_Deep-Neural-Network_Regression-Neural-Network.ipynb">Milestone 3 - Simple Neural Network, Deep Neural Network, Regression Neural Network</a><br>
   </summary>
   
 <ul>
